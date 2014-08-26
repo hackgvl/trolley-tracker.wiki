@@ -16,7 +16,8 @@ h2. Requirements for main features
 * What's the stop that is the shortest wait
 * Map to draw this stuff on
 
-h2. A "marketing" page got built 
+h2. A "marketing" page got built
+ 
 www.codeforgreenville.org/trolley-tracker
 
 h2. Folks got stuff assigned
