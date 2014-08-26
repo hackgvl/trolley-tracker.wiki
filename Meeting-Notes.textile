@@ -1,3 +1,12 @@
+h1. Notes from Meeting on 8/26
+* Can we get the actual routes for the trolley each day. The concern is we can't give an accurate 'time until trolley arrives' without knowing the route. 
+** ?Send GreenLink an approve email each day?
+** ?Once a route is done once in a day we can know the route for the rest of the day?
+* Regular schedule info: http://www.greenvillesc.gov/RideGreenlink/forms/TrolleyMap_2014.pdf
+
+
+----
+----
 * We hosted Kathy Vass & Gregory Baney from the City of Greenville Department of Transportation (GreenLink)
 * RouteShout: private app for rider tracking, gps on fixed route busses
 ** Fixed Route Trolleys do not have tracking capability currently, only buses
