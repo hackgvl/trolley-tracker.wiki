@@ -4,11 +4,11 @@ h1. Notes from Meeting on 8/26
 ** ?Once a route is done once in a day we can know the route for the rest of the day?
 * Regular schedule info: http://www.greenvillesc.gov/RideGreenlink/forms/TrolleyMap_2014.pdf
 
-h1. Basic features
+h2. Basic features
 * Where I am in relation to the trolley and all the trolley stops 
 * How long do I have to wait at each stop
 
-h1. Requirements for main features
+h2. Requirements for main features
 * User GPS - @bikeoid is doing some test data for this
 * Trolley GPS info - @thedanfields is building some test data on this
 * Know the trolley route
@@ -16,10 +16,10 @@ h1. Requirements for main features
 * What's the stop that is the shortest wait
 * Map to draw this stuff on
 
-h1. A "marketing" page got built 
+h2. A "marketing" page got built 
 www.codeforgreenville.org/trolley-tracker
 
-h1. Folks got stuff assigned
+h2. Folks got stuff assigned
 @bikeoid is doing some test user GPS info
 @thedanfields is doing some test trolley GPS info
 
