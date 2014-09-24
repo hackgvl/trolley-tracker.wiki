@@ -9,12 +9,16 @@
 * Create a Trolley Route Diagram without a Map. A diagram which is easier for daily user to read/identify
 * * Use Icons for Signage to represent pertinent things on the Diagram
 * * * EX] P = Parking, B = Bus Stop/Line, T = Trolley Stop, Other?
-* Trolley Runs:
-** 6-11 pm Thursdays and Fridays
-** 10 am to 11 pm Saturdays
-** 1-8 pm Sundays
+* 2 Trolley Run Details:
+* Downtown Trolley
+* ** 6-11 pm Thursdays & Fridays
+* ** 10 am to 11 pm Saturdays
+* ** 1-8 pm Sundays
+* Heritage Green Trolley Route Hours
+* ** 10 am to 6 pm Saturdays
+* ** 1-6 pm Sundays
 * GreenLink has two Trolleys total, but do both run during the regular schedule? 
-* * We need to answer this
+* * Answered above
 * Marketing Idea: Fete Magazine. Get Ideas from them. Market our application in their Magazine
 * Display Idea: Aggregate/Pull Local Events and Display on the Map (Date/Time/Location/Promotions?)
 ** Display Greenville Drive Games/Events
