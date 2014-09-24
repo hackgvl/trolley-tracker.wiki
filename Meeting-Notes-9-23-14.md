@@ -9,7 +9,10 @@
 * Create a Trolley Route Diagram without a Map. A diagram which is easier for daily user to read/identify
 * * Use Icons for Signage to represent pertinent things on the Diagram
 * * * EX] P = Parking, B = Bus Stop/Line, T = Trolley Stop, Other?
-* Trolley Runs Thur - Sun
+* Trolley Runs:
+** 6-11 pm Thursdays and Fridays
+** 10 am to 11 pm Saturdays
+** 1-8 pm Sundays
 * GreenLink has two Trolleys total, but do both run during the regular schedule? 
 * * We need to answer this
 * Marketing Idea: Fete Magazine. Get Ideas from them. Market our application in their Magazine
@@ -27,4 +30,3 @@
 ## We highly encourage all interested Android/iOS/Web App folks who are interested in being a part of this project to attend so we can get your valuable input and ideas into the Wire Frames/Mockups! 
 
 # UI Meeting: 10/9/14 6 - 7pm at OpenWorks
-
