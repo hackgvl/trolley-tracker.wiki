@@ -9,6 +9,7 @@
 * Create a Trolley Route Diagram without a Map. A diagram which is easier for daily user to read/identify
 * * Use Icons for Signage to represent pertinent things on the Diagram
 * * * EX] P = Parking, B = Bus Stop/Line, T = Trolley Stop, Other?
+* * ** Found a [Route Diagram here](http://www.greenvillesc.gov/RideGreenlink/forms/TrolleyMap_2014.pdf). Maybe they just need better marketing for this part?
 * 2 Trolley Run Details:
 * Downtown Trolley
 * ** 6-11 pm Thursdays & Fridays
