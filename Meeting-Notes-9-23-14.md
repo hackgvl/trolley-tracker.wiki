@@ -30,6 +30,8 @@
 * Can we get sponsorship for our application? 
 ** Banner Ads?
 ** Events on the Map with Promotion or Sponsored listings?
+* Can we get our Transit information on Google Maps?
+** Yes, see this: http://maps.google.com/help/maps/mapcontent/transit/participate.html
 
 # Next Meeting will be a Brainstorming session and discussion/planning for the UI.
 ## We highly encourage all interested Android/iOS/Web App folks who are interested in being a part of this project to attend so we can get your valuable input and ideas into the Wire Frames/Mockups! 
