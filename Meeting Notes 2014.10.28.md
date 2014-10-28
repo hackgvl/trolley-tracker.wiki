@@ -1,4 +1,5 @@
 **What's Happened Since Last Meeting**
+
 The domain http://yeahthattrolley.com has been purchased.
 
 The group meet two weeks ago around clarifying the user-interface / wireframe.
