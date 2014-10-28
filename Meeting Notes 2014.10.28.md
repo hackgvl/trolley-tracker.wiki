@@ -7,9 +7,9 @@ Dan did a on the street survey on main street.  One guy suggested someone build 
 
 Danielle came up with a few mockups.
 
-Adam is meeting with GreenLink at an event tomorrow if questions need to be passed along.
+Adam is meeting with [GreenLink](http://www.greenvillesc.gov/RideGreenlink/) at an event tomorrow if questions need to be passed along.
 
-**What Happened At This Event
+**What Happened At This Event**
 
 
-**Next Steps
+**Next Steps**
