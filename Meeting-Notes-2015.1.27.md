@@ -2,18 +2,18 @@ It sounds like not much happened since our last meeting. I  (Jeremy) will get Da
 
 With the help of the Cococa Heads (iOS Developers Meetup) 4 main tasks remain:
 
-Application Development
-Data Capture Device and Process
-Web Server which serves the requests
-Receiver application (if something other than the Application itself)
+- Application Development 
+- Data Capture Device and Process
+- Web Server which serves the requests 
+- Receiver application (if something other than the Application itself)
+
 Things to determine:
+- What type of device
+- How to power the device
+- How to secure the device
+- How to get the network for the device
 
-What type of device
-How to power the device
-How to secure the device
-How to get the network for the device
 Tasks to be completed before January's meeting:
-
-Connect Dan and Ryan Poolos to get some data to the application
-Attempt to get a Demo on the application the CocoaHeads built
-Jeremy: Get old Samsung Galaxy S, root it and add a Tmobile Plan for network and get to Dan
+- Connect Dan and Ryan Poolos to get some data to the application
+- Attempt to get a Demo on the application the CocoaHeads built
+- Jeremy: Get old Samsung Galaxy S, root it and add a Tmobile Plan for network and get to Dan
